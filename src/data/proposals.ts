@@ -133,7 +133,50 @@ export const PROPOSALS_DATA: ProposalItem[] = [
     },
   },
 
-  // 4. Landing Pages de Alta Conversión (Cuarto - Reemplaza WordPress)
+  // 4. Hacienda Club El Pórtico 3D (Visor Inmobiliario Interactivo)
+  {
+    id: 'landing-conjunto-3d',
+    title: 'Hacienda Club El Pórtico 3D',
+    category: 'custom',
+    categoryLabel: 'Inmobiliaria & Visor 3D',
+    badgeLeft: 'RECORRIDO 3D',
+    badgeRight: 'DEMO EN VIVO',
+    logoType: 'landing',
+    demoUrl: 'https://landingconjunto.mateedev.com',
+    description:
+      'Experiencia inmobiliaria interactiva en 3D con Three.js y Angular 21. Permite recorrer el condominio campestre, inspeccionar villas en modo dollhouse, cambiar entre día/atardecer o plano CAD y cotizar lotes en vivo por WhatsApp.',
+    features: [
+      'Recorrido cinematográfico guiado ("Ver Historia") y exploración libre 3D',
+      'Masterplan interactivo de 12 lotes con estado en vivo y filtro de disponibles',
+      'Modo corte interior (dollhouse), Blueprint CAD y cambio de luz Día / Atardecer',
+      'Panel comercial con calculadora de cuotas COP y reserva directa por WhatsApp',
+    ],
+    price: 'Propuesta a Medida',
+    billingPeriod: '',
+    license: 'Desarrollo Llave en Mano / Propiedad Total del Cliente',
+    details: {
+      overview:
+        'Hacienda Club El Pórtico 3D convierte un catálogo inmobiliario tradicional en una sala de ventas digital interactiva. Los compradores pueden explorar cada lote, levantar el techo de las villas para ver el interior, proyectar su financiación y reservar directamente con un asesor.',
+      whyNeeded:
+        'En proyectos campestres y sobre planos, mostrar solo renders estáticos o PDFs reduce la confianza del comprador. Un visor 3D web instantáneo acelera la decisión de compra desde cualquier celular o computador.',
+      includedItems: [
+        'Recorrido guiado tipo scrollytelling con vuelos suaves de cámara y waypoints',
+        'Visualización de lotes por disponibilidad (Disponible, Reservado, Vendido)',
+        'Modo Blueprint CAD arquitectónico y vista de iluminación Día / Atardecer Dorado',
+        'Simulador interactivo de financiación y botón de reserva directa por WhatsApp',
+        'Despliegue optimizado en subdominio propio con acceso protegido desde mateedev.com',
+      ],
+      technicalHighlights: [
+        'Stack: Angular 21 (Standalone + Signals), Three.js, GSAP',
+        'Post-procesado PBR con ACES Filmic Tone Mapping y Bloom sutil',
+        'Optimizado con ejecución fuera de NgZone y limpieza de recursos WebGL',
+      ],
+      contractTerms:
+        'Adaptable a cualquier constructora o proyecto inmobiliario con personalización de masterplan, precios y modelos 3D propios.',
+    },
+  },
+
+  // 5. Landing Pages de Alta Conversión (Quinto - Reemplaza WordPress)
   {
     id: 'landing-pages',
     title: 'Landing Pages de Alta Conversión',
