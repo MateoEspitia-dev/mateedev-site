@@ -142,6 +142,7 @@ export const PROPOSALS_DATA: ProposalItem[] = [
     badgeLeft: 'RECORRIDO 3D',
     badgeRight: 'DEMO EN VIVO',
     logoType: 'landing',
+    image: '/HaciendaElPortico.jpg',
     demoUrl: 'https://landingconjunto.mateedev.com',
     description:
       'Experiencia inmobiliaria interactiva en 3D con Three.js y Angular 21. Permite recorrer el condominio campestre, inspeccionar villas en modo dollhouse, cambiar entre día/atardecer o plano CAD y cotizar lotes en vivo por WhatsApp.',
